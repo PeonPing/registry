@@ -3580,6 +3580,328 @@
             "quality": "silver"
         },
         {
+            "name": "dow-ru-bonesinger",
+            "display_name": "Dawn of War RU — Костопев",
+            "version": "0.1.0",
+            "description": "Русские реплики: Костопев (Эльдары), Dawn of War. Голосовые события работы ИИ-агента.",
+            "author": {
+                "name": "quick-brown-foxxx",
+                "github": "quick-brown-foxxx"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "user.spam"
+            ],
+            "language": "ru",
+            "sound_count": 12,
+            "total_size_bytes": 657304,
+            "source_repo": "quick-brown-foxxx/peonping-dow-ru",
+            "source_ref": "b6766249c0c65e1eba873f5dd27b4d94b0fb7c47",
+            "source_path": "packs/dow-ru-bonesinger",
+            "manifest_sha256": "a61de2e0a081ddd2660ec0b50f3a9e8838928c8fa98603313d5a159421fffd79",
+            "tags": [
+                "gaming",
+                "warhammer",
+                "dawn-of-war",
+                "russian",
+                "builder"
+            ],
+            "preview_sounds": [
+                "d972abb7dfd954271e1384c0fa113ab2c37acaea0cd7cb83019a8ff504f1ab0f.mp3",
+                "d9e4eca9280fed4389b766e9835d52fb18e2d93310c5cc43bf0b8e591e65cb64.mp3",
+                "e8c7e74b7b81d64702a98c029d455241f229ca169f5b3e2d80051abf3ec4656e.mp3"
+            ],
+            "added": "2026-12-02",
+            "updated": "2026-12-02"
+        },
+        {
+            "name": "dow-ru-ecclesiarchal-servitor",
+            "display_name": "Dawn of War RU — Сервитор Экклезиархии",
+            "version": "0.1.0",
+            "description": "Русские реплики: Сервитор Экклезиархии (Сёстры Битвы), Dawn of War. Голосовые события работы ИИ-агента.",
+            "author": {
+                "name": "quick-brown-foxxx",
+                "github": "quick-brown-foxxx"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "user.spam"
+            ],
+            "language": "ru",
+            "sound_count": 14,
+            "total_size_bytes": 337927,
+            "source_repo": "quick-brown-foxxx/peonping-dow-ru",
+            "source_ref": "b6766249c0c65e1eba873f5dd27b4d94b0fb7c47",
+            "source_path": "packs/dow-ru-ecclesiarchal-servitor",
+            "manifest_sha256": "09d2d49be3a2adbb6a6b378bb4900de37ff5c6300d3c59d6b079744ae2e9387b",
+            "tags": [
+                "gaming",
+                "warhammer",
+                "dawn-of-war",
+                "russian",
+                "builder"
+            ],
+            "preview_sounds": [
+                "f5a9e434e8561dc4996b8253fc2752a3b1c8dc83a49ec028f6b0f8a250875286.mp3",
+                "f802d2cc29623d37cd05c7c37d397e9932964977c6f30008669682c080151ac7.mp3",
+                "01c773df0b8c84628f0480966db6de5277def5847edd33b04f0c1dffc71b899c.mp3"
+            ],
+            "added": "2026-12-02",
+            "updated": "2026-12-02"
+        },
+        {
+            "name": "dow-ru-enginseer",
+            "display_name": "Dawn of War RU — Техножрец",
+            "version": "0.1.0",
+            "description": "Русские реплики: Техножрец (Имперская Гвардия), Dawn of War. Голосовые события работы ИИ-агента.",
+            "author": {
+                "name": "quick-brown-foxxx",
+                "github": "quick-brown-foxxx"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "user.spam"
+            ],
+            "language": "ru",
+            "sound_count": 26,
+            "total_size_bytes": 1248954,
+            "source_repo": "quick-brown-foxxx/peonping-dow-ru",
+            "source_ref": "b6766249c0c65e1eba873f5dd27b4d94b0fb7c47",
+            "source_path": "packs/dow-ru-enginseer",
+            "manifest_sha256": "9cad5c858fa2d03f1d009c11bd89ee567e25ea0382c63e378316cbc993752531",
+            "tags": [
+                "gaming",
+                "warhammer",
+                "dawn-of-war",
+                "russian",
+                "builder"
+            ],
+            "preview_sounds": [
+                "9413b8185bbf44df1591a220f777003c9cc212b94251cbaee3be2dc414a789ca.mp3",
+                "debf16e8654bc52c267ed745f70c08a100e54ae48bf26a955b1104bd1b391004.mp3",
+                "f164f8446d843e9d5264e96b8a6514348d4c1995ef49d1448bd6d2461938090a.mp3"
+            ],
+            "added": "2026-12-02",
+            "updated": "2026-12-02"
+        },
+        {
+            "name": "dow-ru-gretchin",
+            "display_name": "Dawn of War RU — Гретчины",
+            "version": "0.1.0",
+            "description": "Русские реплики: Гретчины (Орки), Dawn of War. Голосовые события работы ИИ-агента.",
+            "author": {
+                "name": "quick-brown-foxxx",
+                "github": "quick-brown-foxxx"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "user.spam"
+            ],
+            "language": "ru",
+            "sound_count": 37,
+            "total_size_bytes": 1076893,
+            "source_repo": "quick-brown-foxxx/peonping-dow-ru",
+            "source_ref": "b6766249c0c65e1eba873f5dd27b4d94b0fb7c47",
+            "source_path": "packs/dow-ru-gretchin",
+            "manifest_sha256": "0fbf5e95915c2edf25a47fc27df7be63779a272431000ba353a02bd508f42d22",
+            "tags": [
+                "gaming",
+                "warhammer",
+                "dawn-of-war",
+                "russian",
+                "builder"
+            ],
+            "preview_sounds": [
+                "b4747e15b26428612e15fdf2ca2d46977b560262e4b425222f604cfba91d9aa4.mp3",
+                "02fe2e4de68292b554e1d1dcdc712be4630c565e1dcfe4a894f80afa9b1d20dc.mp3",
+                "1b4e6d17fa2100546c5c814060e9519e019b7200556cb584c81acb929556ff1f.mp3"
+            ],
+            "added": "2026-12-02",
+            "updated": "2026-12-02"
+        },
+        {
+            "name": "dow-ru-heretic",
+            "display_name": "Dawn of War RU — Еретик",
+            "version": "0.1.0",
+            "description": "Русские реплики: Еретик (Космодесант Хаоса), Dawn of War. Голосовые события работы ИИ-агента.",
+            "author": {
+                "name": "quick-brown-foxxx",
+                "github": "quick-brown-foxxx"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "user.spam"
+            ],
+            "language": "ru",
+            "sound_count": 17,
+            "total_size_bytes": 599397,
+            "source_repo": "quick-brown-foxxx/peonping-dow-ru",
+            "source_ref": "b6766249c0c65e1eba873f5dd27b4d94b0fb7c47",
+            "source_path": "packs/dow-ru-heretic",
+            "manifest_sha256": "9d2d8e121d45c87833895a70bdc26148dd3327fa473ae6f7f98220b269603ec6",
+            "tags": [
+                "gaming",
+                "warhammer",
+                "dawn-of-war",
+                "russian",
+                "builder"
+            ],
+            "preview_sounds": [
+                "78c529345d68e78aff9874aa6d1c137094a9dcbb5e806ddbb0bfff4300a1831b.mp3",
+                "d6b0c6469b2fdf17062d94117df83fb38b0a6e2140badf0625a98e3b55b44982.mp3",
+                "e3237b01d41505d5aaedde89a0ea37e163eefe98cc4a57fe18f7a5c995436033.mp3"
+            ],
+            "added": "2026-12-02",
+            "updated": "2026-12-02"
+        },
+        {
+            "name": "dow-ru-servitor",
+            "display_name": "Dawn of War RU — Сервитор",
+            "version": "0.1.0",
+            "description": "Русские реплики Сервитора из Dawn of War для событий работы ИИ-агента.",
+            "author": {
+                "name": "quick-brown-foxxx",
+                "github": "quick-brown-foxxx"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "user.spam"
+            ],
+            "language": "ru",
+            "sound_count": 13,
+            "total_size_bytes": 469598,
+            "source_repo": "quick-brown-foxxx/peonping-dow-ru",
+            "source_ref": "b6766249c0c65e1eba873f5dd27b4d94b0fb7c47",
+            "source_path": "packs/dow-ru-servitor",
+            "manifest_sha256": "8448d9372d164e54933d8fc6fc78b7c601e6fc22abf595f5041c64c4b07277d7",
+            "tags": [
+                "gaming",
+                "warhammer",
+                "dawn-of-war",
+                "russian",
+                "builder"
+            ],
+            "preview_sounds": [
+                "405510.mp3",
+                "405530.mp3"
+            ],
+            "added": "2026-12-02",
+            "updated": "2026-12-02"
+        },
+        {
+            "name": "dow-ru-tau-builder",
+            "display_name": "Dawn of War RU — Строительный дрон",
+            "version": "0.1.0",
+            "description": "Русские реплики: Строительный дрон (Империя Тау), Dawn of War. Голосовые события работы ИИ-агента.",
+            "author": {
+                "name": "quick-brown-foxxx",
+                "github": "quick-brown-foxxx"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "user.spam"
+            ],
+            "language": "ru",
+            "sound_count": 21,
+            "total_size_bytes": 574083,
+            "source_repo": "quick-brown-foxxx/peonping-dow-ru",
+            "source_ref": "b6766249c0c65e1eba873f5dd27b4d94b0fb7c47",
+            "source_path": "packs/dow-ru-tau-builder",
+            "manifest_sha256": "fb4611a286dfb6a494f38bf3909411ccdddde62e90cce706860c8a067b416766",
+            "tags": [
+                "gaming",
+                "warhammer",
+                "dawn-of-war",
+                "russian",
+                "builder"
+            ],
+            "preview_sounds": [
+                "5e88c8440803368a3faa50f49e582fd09a0da286a9d3f7ee0f049752e72a6958.mp3",
+                "558df71cb79f65fb560980630901be08d2e10da46915088a40fe21a7a20668f9.mp3",
+                "2513d04409b7af1566fa081cfbe96498477d40524a5b4750c39828f8150d6675.mp3"
+            ],
+            "added": "2026-12-02",
+            "updated": "2026-12-02"
+        },
+        {
+            "name": "dow-ru-tortured-slave",
+            "display_name": "Dawn of War RU — Измученные рабы",
+            "version": "0.1.0",
+            "description": "Русские реплики: Измученные рабы (Тёмные Эльдары), Dawn of War. Голосовые события работы ИИ-агента.",
+            "author": {
+                "name": "quick-brown-foxxx",
+                "github": "quick-brown-foxxx"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "user.spam"
+            ],
+            "language": "ru",
+            "sound_count": 17,
+            "total_size_bytes": 434888,
+            "source_repo": "quick-brown-foxxx/peonping-dow-ru",
+            "source_ref": "b6766249c0c65e1eba873f5dd27b4d94b0fb7c47",
+            "source_path": "packs/dow-ru-tortured-slave",
+            "manifest_sha256": "a97b10425ee4623343e8f8ecaccfb51d92cd63ced0b4bd2eb4c573c0271de668",
+            "tags": [
+                "gaming",
+                "warhammer",
+                "dawn-of-war",
+                "russian",
+                "builder"
+            ],
+            "preview_sounds": [
+                "df4773e4d20360ac7949e6a0d12cd8ab08b049f014d5182925734b780a259df4.mp3",
+                "a250c1de925d4eb95064914fb2916523a064e31ae38bb6282dc5310e7b51bf5a.mp3",
+                "0aaccd0cef1212118042901d75eb95f0aa1b458365c7361a154123a1d9cac35b.mp3"
+            ],
+            "added": "2026-12-02",
+            "updated": "2026-12-02"
+        },
+        {
             "name": "dreamy-minimal",
             "display_name": "Dreamy Beeps",
             "version": "1.0.1",
@@ -16379,5 +16701,5 @@
             "quality": "silver"
         }
     ],
-    "total_packs": 391
+    "total_packs": 405
 }
