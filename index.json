@@ -5625,6 +5625,50 @@
             "quality": "silver"
         },
         {
+            "name": "hillside-signals",
+            "display_name": "Hillside Signals",
+            "version": "1.0.0",
+            "description": "Recognize a coding event by ear. Rising wood tones mean done, two taps ask for input, and a falling phrase signals an error. Two variations per event, no speech.",
+            "author": {
+                "name": "Hillside Innovations LLC",
+                "github": "samjhill"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.end",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "task.progress",
+                "user.spam"
+            ],
+            "language": "en",
+            "license": "MIT",
+            "sound_count": 18,
+            "total_size_bytes": 890660,
+            "source_repo": "samjhill/hillside-signals",
+            "source_ref": "v1.0.0",
+            "source_path": ".",
+            "manifest_sha256": "218ea9a71b69d4e48276f299e6fc19e1b931c0f6a22f7e6ea49b5a3f6bb10d08",
+            "tags": [
+                "instrumental",
+                "wood",
+                "minimal",
+                "original",
+                "notifications"
+            ],
+            "preview_sounds": [
+                "task-complete-1.wav",
+                "input-required-1.wav",
+                "task-error-1.wav"
+            ],
+            "added": "2026-12-04",
+            "updated": "2026-12-04"
+        },
+        {
             "name": "hl2",
             "display_name": "Half-Life 2 (HEV Suit)",
             "version": "1.0.0",
