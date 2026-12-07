@@ -443,6 +443,51 @@
             "quality": "silver"
         },
         {
+            "name": "airbus-cockpit-warnings",
+            "display_name": "Airbus Cockpit Warnings",
+            "version": "1.0.0",
+            "description": "Airbus cockpit warnings and GPWS callouts for your coding agent, mapped by what each callout means: takeoff, approach, touchdown, terrain and stall warnings.",
+            "author": {
+                "name": "Hakim A. Dadache",
+                "github": "adadache"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "user.spam"
+            ],
+            "language": "en",
+            "license": "CC-BY-NC-4.0",
+            "sound_count": 35,
+            "total_size_bytes": 516733,
+            "source_repo": "adadache/openpeon-airbus-cockpit-warnings",
+            "source_ref": "v1.0.0",
+            "source_path": ".",
+            "manifest_sha256": "8c689a1690f20b0048d22553666be6a538794c651c09d7d337e6c4f317cbc720",
+            "tags": [
+                "aviation",
+                "airbus",
+                "cockpit",
+                "gpws",
+                "warnings",
+                "sfx"
+            ],
+            "preview_sounds": [
+                "v1.mp3",
+                "master-warning.mp3",
+                "pull-up.mp3",
+                "gpws-30-ft.mp3",
+                "autopilot-off.mp3"
+            ],
+            "added": "2026-12-06",
+            "updated": "2026-12-06"
+        },
+        {
             "name": "airplane",
             "display_name": "Airplane!",
             "version": "1.0.1",
@@ -16379,5 +16424,5 @@
             "quality": "silver"
         }
     ],
-    "total_packs": 391
+    "total_packs": 392
 }
