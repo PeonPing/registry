@@ -4819,6 +4819,44 @@
             "updated": "2026-10-12"
         },
         {
+            "name": "fe3h-lorenz-hellman-gloucester",
+            "display_name": "Lorenz Hellman Gloucester (FE3H)",
+            "version": "2.0.0",
+            "description": "Audio alerts with terrible haircuts featuring Lorenz Hellman Gloucester from Fire Emblem: Three Houses. Voiced by the excellent Ben Diskin.",
+            "author": {
+                "name": "PD",
+                "github": "JazzFiend"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "input.required",
+                "resource.limit",
+                "task.progress",
+                "user.spam"
+            ],
+            "language": "en",
+            "license": "CC-BY-NC-4.0",
+            "sound_count": 63,
+            "source_repo": "JazzFiend/my-openpeon-packs",
+            "source_ref": "v1.5.0",
+            "source_path": "fe3h-lorenz-hellman-gloucester",
+            "manifest_sha256": "c75056a5410dfb238f8a62740a94c945bd18f7551387b8dba854ef0e3634d856",
+            "tags": [
+                "gaming",
+                "fire-emblem"
+            ],
+            "preview_sounds": [
+                "sounds/My_name_is_lhg.wav",
+                "sounds/Was_there_any_doubt.wav"
+            ],
+            "added": "2026-08-21",
+            "updated": "2026-12-07"
+        },
+        {
             "name": "fibi-chuppi",
             "display_name": "Fibi Chuppi (Phoebe Chupi)",
             "version": "1.0.0",
@@ -7052,44 +7090,6 @@
             ],
             "added": "2026-11-25",
             "updated": "2026-11-25"
-        },
-        {
-            "name": "lorenz-hellman-gloucester",
-            "display_name": "Lorenz Hellman Gloucester (FE3H)",
-            "version": "1.0.0",
-            "description": "Audio alerts with terrible haircuts featuring Lorenz Hellman Gloucester from Fire Emblem: Three Houses. Voiced by the excellent Ben Diskin.",
-            "author": {
-                "name": "PD",
-                "github": "JazzFiend"
-            },
-            "trust_tier": "community",
-            "categories": [
-                "session.start",
-                "task.acknowledge",
-                "task.complete",
-                "task.error",
-                "input.required",
-                "resource.limit",
-                "user.spam"
-            ],
-            "language": "en",
-            "license": "CC-BY-NC-4.0",
-            "sound_count": 26,
-            "source_repo": "JazzFiend/my-openpeon-packs",
-            "source_ref": "v1.2.1",
-            "source_path": "lorenz-hellman-gloucester",
-            "manifest_sha256": "fb7be71bb005b986830346e872edb85c2c78d040e872a0e7a0a0d9efea92936c",
-            "tags": [
-                "gaming",
-                "fire-emblem"
-            ],
-            "preview_sounds": [
-                "sounds/My_name_is_lorenz_hellman_gloucester.wav",
-                "sounds/Was_there_any_doubt.wav"
-            ],
-            "added": "2026-08-21",
-            "updated": "2026-09-08",
-            "quality": "silver"
         },
         {
             "name": "lucio",
