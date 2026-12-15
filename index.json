@@ -2765,7 +2765,7 @@
                 "name": "Eleni Lixourioti",
                 "github": "Geekfish"
             },
-            "trust_tier": "community",
+            "trust_tier": "verified",
             "categories": [
                 "input.required",
                 "resource.limit",
