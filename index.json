@@ -2757,6 +2757,48 @@
             "quality": "silver"
         },
         {
+            "name": "daleks",
+            "display_name": "Daleks (Doctor Who)",
+            "version": "1.0.0",
+            "description": "The Daleks from Doctor Who: famous lines and sound-effects from the series.",
+            "author": {
+                "name": "Eleni Lixourioti",
+                "github": "Geekfish"
+            },
+            "trust_tier": "verified",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.end",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error",
+                "task.progress",
+                "user.spam"
+            ],
+            "language": "en",
+            "license": "CC-BY-NC-4.0",
+            "sound_count": 25,
+            "total_size_bytes": 1354375,
+            "source_repo": "Geekfish/peon-daleks",
+            "source_ref": "v1.0.0",
+            "source_path": ".",
+            "manifest_sha256": "83e3a14684ca21d52a0faff0826ae4027b21cd603bf2ecb2067de88713549062",
+            "tags": [
+                "tv",
+                "doctor-who",
+                "sci-fi",
+                "voice"
+            ],
+            "preview_sounds": [
+                "exterminate.mp3",
+                "tea.mp3"
+            ],
+            "added": "2026-12-15",
+            "updated": "2026-12-15"
+        },
+        {
             "name": "darkreign_freedom_guard",
             "display_name": "Dark Reign: Freedom Guard",
             "version": "1.0.0",
