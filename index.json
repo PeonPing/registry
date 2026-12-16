@@ -6345,6 +6345,45 @@
             "quality": "silver"
         },
         {
+            "name": "kapitan-bomba",
+            "display_name": "Kapitan Bomba",
+            "version": "1.0.0",
+            "description": "Soundpack z dźwiękami z kultowego serialu animowanego \"Kapitan Bomba\".",
+            "author": {
+                "name": "clooss95",
+                "github": "clooss95"
+            },
+            "trust_tier": "community",
+            "categories": [
+                "input.required",
+                "resource.limit",
+                "session.start",
+                "task.acknowledge",
+                "task.complete",
+                "task.error"
+            ],
+            "language": "pl",
+            "license": "CC-BY-NC-4.0",
+            "sound_count": 12,
+            "total_size_bytes": 1055727,
+            "source_repo": "clooss95/kapitan-bomba-sound-pack",
+            "source_ref": "1.0.0",
+            "source_path": ".",
+            "manifest_sha256": "d9b9ac6512da3ec45b2e79e0edb43241ce14c8552ae801b0fcb51667a654d8a9",
+            "tags": [
+                "polish",
+                "animated",
+                "cartoon",
+                "kapitan-bomba"
+            ],
+            "preview_sounds": [
+                "session-start-1.mp3",
+                "task-complete-1.mp3"
+            ],
+            "added": "2026-12-16",
+            "updated": "2026-12-16"
+        },
+        {
             "name": "kart_zhangmiao_19512e8a",
             "display_name": "kart-zhangmiao-19512e8a",
             "version": "1.0.0",
@@ -16379,5 +16418,5 @@
             "quality": "silver"
         }
     ],
-    "total_packs": 391
+    "total_packs": 392
 }
