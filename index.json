@@ -9745,7 +9745,7 @@
         {
             "name": "protoss_probe",
             "display_name": "Protoss Probe (StarCraft)",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "description": "Original StarCraft (1998) Protoss Probe unit sounds",
             "author": {
                 "name": "Michael Zijlstra",
@@ -9765,12 +9765,12 @@
             ],
             "language": "en",
             "license": "CC-BY-NC-4.0",
-            "sound_count": 16,
-            "total_size_bytes": 1044060,
+            "sound_count": 17,
+            "total_size_bytes": 1217002,
             "source_repo": "mzijlstra/peonping-protoss-probe",
-            "source_ref": "v1.0.0",
+            "source_ref": "v1.1.0",
             "source_path": ".",
-            "manifest_sha256": "62bbdd4e6f1105c9be33a4eb6e96cf55420667bde09144a7a1287180e0c9831d",
+            "manifest_sha256": "860b3e930a606bc096cc6c59f5b6f78bb9d848cba6abc7a8c461e83ce17ff509",
             "tags": [
                 "gaming",
                 "starcraft",
@@ -9783,7 +9783,7 @@
                 "sounds/pprwht01.wav"
             ],
             "added": "2026-10-23",
-            "updated": "2026-10-23"
+            "updated": "2026-12-29"
         },
         {
             "name": "pulp_fiction",
